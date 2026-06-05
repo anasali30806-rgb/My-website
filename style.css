@@ -1,0 +1,187 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.navbar {
+    background: rgb(247, 41, 41);
+    padding: 20px;
+    margin: 0%;
+}
+
+.navbar h1 {
+    color: #000;
+    font-family: sans-serif;
+    font-size: 32px;
+    font-weight: bold;
+    font-style: normal;
+    padding: 10px 15px;
+    display: inline;
+}
+
+.navbar span {
+    color: white;
+    font-style: oblique;
+}
+
+.navbar1 {
+    margin-left: 600px;
+    display: inline-block;
+    letter-spacing: 1px;
+    padding: 20px;
+    word-spacing: 18px;
+    color:white;
+    font-weight: 400;
+}
+
+.navbar button {
+    border: 1px solid;
+    border-radius: 20px;
+    padding: 10px 10px;
+    background: #000;
+    color: white;
+    font-family: sans-serif;
+    border-color: red;
+}
+
+.website {
+    background: #FFFFFF;  
+    margin: 0;
+}
+
+.website h3 {
+    padding:30px 60px;
+    color: rgb(5, 5, 236);
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.website h2 {
+    padding:10px 35px ;
+    color: red;
+    font-size: 23px;
+}
+
+.website button {
+    border-radius: 25px;
+    margin: 20px 50px;
+    padding: 15px 30px;
+    background: red;
+    font-weight: bold;
+}
+
+.Name {
+    background: rgb(243, 20, 20);
+    width: 100%;
+    height: 300px;
+}
+
+.Name h1 {
+    color: white;
+    padding-top: 30px;
+    text-align: center;
+    font-family: sans-serif;
+}
+
+.Name span {
+    color: black;
+    font-style: oblique;
+}
+
+.Name p {
+    color: white;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-weight: 500;
+    padding-top: 40px;
+    text-align: center;
+    word-spacing: 5px;
+}
+
+.Anas {
+    background:rgb(243, 20, 20);
+    width: 100%;
+    height: 300px;
+}
+
+.Anas hr {
+    color: white;
+}
+
+.Anas h2 {
+    color: white;
+    font-size: 32px;
+    padding-top: 30px;
+    font-family: sans-serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.Anas span {
+    color: black;
+    font-style: oblique;
+}
+
+.Anas ol {
+    padding: 50px 60px;
+    color:white;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 20px;
+    font-weight: bold;
+    word-spacing: 1px;
+}
+
+.edits {
+    background:rgb(243, 20, 20) ;
+}
+
+.edits h2 {
+    color: white;
+    font-family: sans-serif;
+    font-size: 30px;
+    padding-top: 25px;
+    text-align: center;
+}
+
+.edits span {
+    color: black;
+    font-style: oblique;
+}
+
+.edits p {
+    padding-top: 20px;
+    text-align: center;
+    color: white;
+    font-size: 15px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.edits input {
+    border: 1px solid;
+    border-radius: 20px;
+    padding: 10px 30px;
+    background-color: black;
+    color: white;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 550px;
+    margin-top: 40px;
+}
+
+.edits button {
+    background-color: black;
+    color: white;
+    border: 1px solid;
+    border-radius: 25px;
+    padding: 15px 30px;
+    margin-left: 585px;
+    margin-top:30px ;
+}
+
+.footer {
+    background-color: rgb(243, 20, 20);
+    color: white;
+    font-size: 18px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    text-align: center;
+    padding: 10px 0px 20px 10px;
+}
